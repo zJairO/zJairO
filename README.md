@@ -74,15 +74,12 @@ I code in C, JavaScript, PHP, Python, Rust, Solidity, TypeScript, and just about
 - **Graphics Card**: AMD Radeon RX 7600
 - **RAM**: 128 GB
 - **Storage**: 1TB
-- **OS**: Gentoo
-- **WM**: DWM
+- **OS**: FreeBSD
 
 ### Laptop
 
-- **Model**: Lenovo ThinkPad T14 Gen 5
-- **Processor**: AMD Ryzen 7 PRO 8840U
-- **Graphics Card**: Radeon 780M
-- **RAM**: 32 GB
-- **Storage**: 512 GB SSD
-- **OS**: Gentoo
-- **WM**: DWM
+- **Model**: MacBook Air
+- **Processor**: M1
+- **RAM**: 16 GB
+- **Storage**: 256 GB SSD
+- **OS**: MacOS Sequoia
